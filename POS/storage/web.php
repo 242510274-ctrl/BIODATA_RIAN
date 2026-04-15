@@ -1,0 +1,6 @@
+<?php
+
+use Illuminate\Suport\Facades\Route;
+use App\Http\Controllers\AuthController;
+
+Route::get('/login', [AuthController::class, 'index'])->name('login');

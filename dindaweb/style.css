@@ -1,0 +1,13 @@
+.banner {
+    background: url("https://lh3.googleusercontent.com/pw/AP1GczO2E-6x-yTrSyZJ6pXpSJyxnr_WZltU3-81MEASme2oDYkICqHaHV8D--wvP2zfl6cofoY_F3oCKRosjmJN_9Ua3wSFFmYDP8mqIaiN2wUd40rNAWUyL0bgZCLja3SvqZWEcOgRp9lehB_9jizU3y4-=w1439-h953-s-no-gm?authuser=0") 
+    no-repeat center center;
+    background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 20%;
+    color: wheat;
+}
+
+/* card agar tidak ketutup navbar */
+body {
+  padding-top: 70px; /* sesuaikan dengan tinggi navbar kamu */
+}
